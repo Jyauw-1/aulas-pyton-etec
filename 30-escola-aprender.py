@@ -47,7 +47,7 @@ while True:
             continue
 
         print(f"O salario do professor será: {salario}")
-        input("Pressione <enter para continuar... ")
+        input("Pressione <enter> para continuar... ")
         
     elif(opcao == 2):
         input("Pressione Enter para encerrar o programa...")
